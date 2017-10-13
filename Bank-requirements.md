@@ -1,5 +1,6 @@
 PaymentService:
-method transferMoney(Account from, Account to, int howMuch)
+
+void transferMoney(Account from, Account to, int howMuch)
 ## Version 0.1
 Acceptance criteria:
 1. transfer Money from first to second account
